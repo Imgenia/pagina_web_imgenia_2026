@@ -1,7 +1,7 @@
 import Section from '../Section';
 import ImgeniaText from '../ImgeniaText';
 import { Mail, Calendar, ArrowRight } from 'lucide-react';
-import { LEAD_FORM_URL } from '../../constants/cta';
+import { LEAD_FORM_URL, DEMO_BOOKING_URL } from '../../constants/cta';
 
 export default function Contacto() {
   return (
@@ -35,7 +35,7 @@ export default function Contacto() {
               Reserva 30 minutos en nuestra agenda para una demo personalizada o una reunión.
             </p>
             <a
-              href={LEAD_FORM_URL}
+              href={DEMO_BOOKING_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 text-imgenia-pink font-medium hover:gap-3 transition-all text-sm sm:text-base min-h-[44px] items-center"
